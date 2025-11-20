@@ -1,0 +1,49 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 24px;
+  padding: 32px 24px 40px;
+  background: linear-gradient(90deg, #f7f9fa 40%, #fff 100%);
+}
+
+.hero-card {
+  background-color: #fff;
+  border-radius: 4px;
+  border: 1px solid #d1d7dc;
+  padding: 24px;
+  max-width: 420px;
+}
+
+.hero-card h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.hero-card p {
+  font-size: 14px;
+  color: #3e4143;
+  margin-bottom: 16px;
+}
+
+.hero-btn {
+  background-color: #a435f0;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.hero-illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-blob {
+  width: 260px;
+  height: 220px;
+  border-radius: 32px;
+  background: linear-gradient(135deg, #a435f0, #2d2f31);
+}

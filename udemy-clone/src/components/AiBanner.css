@@ -1,0 +1,80 @@
+.ai-banner {
+  margin: 0 24px 40px;
+  padding: 32px 32px;
+  border-radius: 16px;
+  background-color: #1c1d1f;
+  color: #fff;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.7fr);
+  gap: 32px;
+}
+
+.ai-text h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.ai-text p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.ai-text ul {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.ai-text li::before {
+  content: "● ";
+  font-size: 10px;
+}
+
+.ai-text li {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.ai-btn {
+  background-color: #fff;
+  color: #1c1d1f;
+  border-radius: 4px;
+  border: none;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 4px;
+}
+
+.ai-price {
+  font-size: 12px;
+  color: #d1d7dc;
+}
+
+.ai-visual {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-card {
+  border-radius: 16px;
+  background: linear-gradient(135deg, #a435f0, #833ab4);
+}
+
+.ai-card.big {
+  width: 160px;
+  height: 220px;
+}
+
+.ai-card.tall {
+  width: 140px;
+  height: 260px;
+  background: linear-gradient(135deg, #2563eb, #a855f7);
+}
+
+.ai-card.small {
+  width: 120px;
+  height: 140px;
+  background: linear-gradient(135deg, #ec4899, #f97316);
+}
